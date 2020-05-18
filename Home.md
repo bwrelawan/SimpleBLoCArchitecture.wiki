@@ -1,2 +1,1 @@
-Welcome to the SimpleBLoCArchitecture wiki!
-skalalalala
+Welcome to the SimpleBLoCArchitecture!
